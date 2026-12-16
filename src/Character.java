@@ -20,7 +20,16 @@ public class Character {
       shield = false;
       shieldAmmount = 0;
    }
-   public Character(String name, int age, boolean alive, double life, int strength, int resistence, int intelligence, boolean shield, int shieldAmmount) {
+   public Character(String name, 
+                    int age, 
+                    boolean alive, 
+                    double life, 
+                    int strength, 
+                    int resistence, 
+                    int intelligence, 
+                    boolean shield, 
+                    int shieldAmmount) {
+
       this.name = name;
       this.age = age; 
       this.alive = alive;

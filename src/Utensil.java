@@ -31,4 +31,25 @@ public class Utensil {
       utensilAttackPower = 10;
       utensilDefensePower = 10
    }
+   
+   public Utesnil(String utensilName, 
+                  String utensilClass,
+                  String utensilDescription,
+                  int strengthNecessaryToUse,
+                  int resistenceNecessaryToUse,
+                  int intelligenceNecessaryToUse,
+                  double utensilResistence,
+                  double utensilAttackPower,
+                  double utensilDefensePower) {
+   
+   this.utensilName = utensilName;
+   this.utensilClass = utensilclass;
+   this.utensilDescription = utensilDescription;
+   this.strengthNecessaryToUse = strengthNecessaryToUse;
+   this.resistenceNecessaryToUse = resistenceNecessaryToUse;
+   this.intelligenceNecessaryToUse = intelligenceNecessaryToUse;
+   this.utensilResistence = utensilResistence;
+   this.utensilAttackPower = utensilAttackPower;
+   this.utensilDefensePower = utensilDefensePower;
+   }
 }
