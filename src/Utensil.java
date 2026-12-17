@@ -9,10 +9,10 @@ public class Utensil {
    private String utensilClass; // Book, sword, watch, knife, magic etc.
    private String utensilDescription; // What the utensil is capable of?
    
-   private int strengthNecessaryToUse; // Character's strength necessary to use the utensil. Character can have the utensil
+   private int strengthNecessary; // Character's strength necessary to use the utensil. Character can have the utensil
                                        // but unable to use, if the strength or other aspect isn't enough.
-   private int resistenceNecessaryToUse;
-   private int intelligenceNecessaryToUse;
+   private int resistenceNecessary;
+   private int intelligenceNecessary;
    
    private double utensilResistence;
    private double utensilAttackPower;
@@ -23,33 +23,91 @@ public class Utensil {
       utensilClass = "Utensil Class";
       utensilDescription = "Utensil Description";
       
-      strengthNecessaryToUse = 20;
-      resistenceNecessaryToUse = 20;
-      intelligenceNecessaryToUse = 90;
+      strengthNecessary = 20;
+      resistenceNecessary = 20;
+      intelligenceNecessary = 90;
       
       utensilResistence = 10;
       utensilAttackPower = 10;
-      utensilDefensePower = 10
+      utensilDefensePower = 10;
    }
    
-   public Utesnil(String utensilName, 
+   public Utensil(String utensilName, 
                   String utensilClass,
                   String utensilDescription,
-                  int strengthNecessaryToUse,
-                  int resistenceNecessaryToUse,
-                  int intelligenceNecessaryToUse,
+                  int strengthNecessary,
+                  int resistenceNecessary,
+                  int intelligenceNecessary,
                   double utensilResistence,
                   double utensilAttackPower,
                   double utensilDefensePower) {
    
    this.utensilName = utensilName;
-   this.utensilClass = utensilclass;
+   this.utensilClass = utensilClass;
    this.utensilDescription = utensilDescription;
-   this.strengthNecessaryToUse = strengthNecessaryToUse;
-   this.resistenceNecessaryToUse = resistenceNecessaryToUse;
-   this.intelligenceNecessaryToUse = intelligenceNecessaryToUse;
+   this.strengthNecessary = strengthNecessary;
+   this.resistenceNecessary = resistenceNecessary;
+   this.intelligenceNecessary = intelligenceNecessary;
    this.utensilResistence = utensilResistence;
    this.utensilAttackPower = utensilAttackPower;
    this.utensilDefensePower = utensilDefensePower;
+   }
+   
+   //Getters
+   public String getUtensilName() {
+      return utensilName;
+   }
+   public String getUtensilClass() {
+      return utensilClass;
+   }
+   public String getUtensilDescription() {
+      return utensilDescription;
+   }
+   public int getStrengthNecessary() {
+      return strengthNecessary;
+   }
+   public int getResistenceNecessary() {
+      return resistenceNecessary;
+   }
+   public int getIntelligenceNecessary() {
+      return intelligenceNecessary;
+   }
+   public double getUtensilResistence() {
+      return utensilResistence;
+   }
+   public double getUtensilAttackPower() {
+      return utensilAttackPower;
+   }
+   public double getUtensilDefensePower() {
+      return utensilDefensePower;
+   }
+  
+   //Setters 
+   public void setUtensilName(String utensilName) {
+      this.utensilName = utensilName;
+   }
+   public void setUtensilClass(String utensilClass) {
+      this.utensilClass = utensilClass;
+   }
+   public void setUtensilDescription(String utensilDescription) {
+      this.utensilDescription = utensilDescription;
+   }
+   public void setStrengthNecessary(int strengthNecessary) {
+      this.strengthNecessary = strengthNecessary;
+   }
+   public void setResistenceNecessary(int resistenceNecessary) {
+      this.resistenceNecessary = resistenceNecessary;
+   }
+   public void setIntelligenceNecessary(int intelligenceNecessary) {
+      this.intelligenceNecessary = intelligenceNecessary;
+   }
+   public void setUtensilResistence(double utensilResistence) {
+      this.utensilResistence = utensilResistence;
+   }
+   public void setUtensilAttackPower(double utensilAttackPower) {
+      this.utensilAttackPower = utensilAttackPower;
+   }
+   public void setUtensilDefensePower(double utensilDefensePower) {
+      this.utensilDefensePower = utensilDefensePower;
    }
 }

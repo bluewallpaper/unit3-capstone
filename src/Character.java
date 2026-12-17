@@ -7,7 +7,9 @@ public class Character {
    private int resistence;
    private int intelligence;
    private boolean shield;
-   private int shieldAmmount;
+   private double shieldLife;
+   
+   public int objectCount = 0;
    
    public Character() {
       name = "Name";
@@ -18,8 +20,9 @@ public class Character {
       resistence = 20;
       intelligence = 90;
       shield = false;
-      shieldAmmount = 0;
+      shieldLife = 0;
    }
+   
    public Character(String name, 
                     int age, 
                     boolean alive, 
@@ -28,7 +31,7 @@ public class Character {
                     int resistence, 
                     int intelligence, 
                     boolean shield, 
-                    int shieldAmmount) {
+                    double shieldLife) {
 
       this.name = name;
       this.age = age; 
@@ -38,6 +41,61 @@ public class Character {
       this.resistence = resistence;
       this.intelligence = intelligence;
       this.shield = shield;
-      this.shieldAmmount = shieldAmmount;
+      this.shieldLife = shieldLife;
+   }
+   
+   // Getters
+   public String getName() {
+      return name;
+   }
+   public int getAge() { 
+      return age;
+   }
+   public boolean getAlive() {
+      return alive;
+   }
+   public double getLife() { 
+      return life;
+   }
+   public int getStrength() {
+      return strength;
+   }
+   public int getResistence() {
+      return resistence;
+   }
+   public int getIntelligence() {
+      return intelligence;
+   }
+   public boolean getShield() {
+      return shield;
+   }
+   public double getShieldLife() {
+      return shieldLife;
+   }
+   
+   // Setters
+   public void setName(String name) {
+      this.name = name;
+   }
+   public void setAge(int age) {
+      this.age = age;
+   }
+   public void setLife(double life) {
+      this.life = life;
+   }
+   public void setStrength(int strength) {
+      this.strength = strength;
+   }
+   public void setResistence(int resistence) {
+      this.resistence = resistence;
+   }
+   public void setIntelligence(int intelligence) {
+      this.intelligence = intelligence;
+   }
+   public void setShield(boolean shield) {
+      this.shield = shield;
+   }
+   public void setShieldLife(double shieldLife) {
+      this.shieldLife = shieldLife;
    }
 }
