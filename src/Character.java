@@ -9,7 +9,9 @@ public class Character {
    private boolean shield;
    private double shieldLife;
    
-   public int objectCount = 0;
+   private Utensil utensil;
+   
+   private static int objectCount = 0;
    
    public Character() {
       name = "Name";
